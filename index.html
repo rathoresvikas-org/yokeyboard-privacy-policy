@@ -14,7 +14,7 @@ footer { border-top:1px solid var(--line); margin-top:2.5rem; padding-top:1rem; 
 </style></head><body><main>
 <!-- policy-content:start -->
 <h1>YoKeyboard Privacy Policy</h1>
-<p>Effective date: November 27, 2026</p>
+<p>Effective date: November 30, 2026</p>
 <p>Developer: <strong>RathoreSVikas (Vikas Singh Rathore)</strong></p>
 <p>Privacy and support contact: <a href="mailto:rathoresvikas@outlook.com">rathoresvikas@outlook.com</a></p>
 <p>This policy explains how YoKeyboard (org.yokeyboard.app) handles information when you use the keyboard and its related tools.</p>
@@ -32,9 +32,9 @@ footer { border-top:1px solid var(--line); margin-top:2.5rem; padding-top:1rem; 
 <h2>Optional voice typing</h2>
 <p>Voice typing uses Android&#x27;s explicitly on-device speech-recognition service on supported devices. It requires microphone permission, Android 12 or newer, and a compatible service and language resource. The app does not fall back to a generic online recognizer when the on-device service is unavailable.</p>
 <p>Audio is handled by the device&#x27;s recognition service to produce a transcript. YoKeyboard does not implement an audio-recording archive in the reviewed voice path. You can revoke microphone permission in Android settings. Service availability and any language-resource setup depend on the device and service provider.</p>
-<h2>Backups and exports</h2>
-<p>You can create a passphrase-encrypted backup of keyboard settings and personal data, including vocabulary-related information and learned word sequences, shortcuts/snippets and emoji history. The ordinary backup does not include clipboard contents.</p>
-<p>The backup picker requests local files. Choose device storage or Downloads. YoKeyboard restricts backup and restore to local files and supported Android system storage providers. Keep the passphrase safe; it is needed to restore the backup. Copies you save or share outside the app are not removed by clearing app-local data.</p>
+<h2>Local data and older backup files</h2>
+<p>Starting with version 1.0.0-beta.2, the app keeps keyboard settings and personalization on the device. This version has no backup export or file import.</p>
+<p>Earlier versions could create passphrase-encrypted backup files. Updating YoKeyboard preserves your existing settings and learned words. Any older backup files remain where you saved them and can be deleted through your file manager.</p>
 <h2>Purchases</h2>
 <p>YoKeyboard is offered as a one-time paid download through Google Play, with an intended US price of US$10.00. Local prices and applicable taxes are shown by Google Play. Google processes checkout and payment information; YoKeyboard does not ask you to enter payment-card details into the keyboard app.</p>
 <p>Google may make transaction information available to the developer for order support and business records. If you contact us about a purchase, please provide only the details needed to identify the issue, such as the order identifier, and never send a card number or security code.</p>
@@ -44,9 +44,9 @@ footer { border-top:1px solid var(--line); margin-top:2.5rem; padding-top:1rem; 
 <p>Do not post private reports, backups or typing records in public GitHub issues. Contact the privacy/support address above to ask about information you have sent us or request deletion where applicable. We cannot remotely erase information stored only on your device or copies held independently by other recipients.</p>
 <h2>Deleting local information</h2>
 <p>Use the personal-dictionary and clipboard controls to manage their respective contents. Clear Learned Vocabulary removes learned vocabulary. Settings, shortcuts and separately exported files have their own controls.</p>
-<p>To remove the app&#x27;s local data, use Android&#x27;s app-storage controls to clear YoKeyboard&#x27;s storage or uninstall the app. These actions reset the keyboard and its personalization; switch to another keyboard and preserve any wanted data first. Delete separately saved backups, reports and exports from their storage locations as needed. The app disables Android automatic backup, but this is not a promise that every OEM transfer tool or user-managed backup is prevented.</p>
+<p>Clearing YoKeyboard&#x27;s storage or uninstalling it removes local settings and personalization. Switch to another keyboard first. Android automatic backup is disabled for YoKeyboard. Device manufacturers may offer their own transfer tools.</p>
 <h2>Security</h2>
-<p>The app uses Android app storage protections. Exported keyboard backups use passphrase-based encryption. This does not mean every local setting or personal word is separately encrypted. Device compromise, weak passphrases or sharing a file with its passphrase can expose information.</p>
+<p>Android app storage protections restrict access to the keyboard’s local data. Anyone with access to an unlocked or compromised device may be able to see personal information.</p>
 <h2>This policy webpage</h2>
 <p>This webpage is hosted on GitHub Pages. Visiting it involves your browser and GitHub&#x27;s hosting services. Their handling of website traffic is separate from the keyboard&#x27;s local processing. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub&#x27;s Privacy Statement</a>.</p>
 <h2>Audience</h2>
